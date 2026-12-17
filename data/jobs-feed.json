@@ -1,174 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:55:50.809552+06:00",
+  "generatedAt": "2026-12-18T03:59:53.855142+06:00",
   "sources": [
     {
       "id": "alljobs",
-      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "checkedAt": "2026-12-18T03:59:53.855142+06:00",
       "ok": true,
-      "count": 111,
+      "count": 106,
       "detailFailures": 0
     },
     {
       "id": "prothomalo_chakri",
-      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "checkedAt": "2026-12-18T03:59:53.855142+06:00",
       "ok": true,
-      "count": 3,
+      "count": 1,
       "detailFailures": 0
     },
     {
       "id": "bdgovtjob_rss",
-      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "checkedAt": "2026-12-18T03:59:53.855142+06:00",
       "ok": true,
       "count": 10,
       "detailFailures": 0
     },
     {
       "id": "livemcq_cat",
-      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "checkedAt": "2026-12-18T03:59:53.855142+06:00",
       "ok": true,
       "count": 20,
       "detailFailures": 0
     },
     {
       "id": "biddabari_list",
-      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "checkedAt": "2026-12-18T03:59:53.855142+06:00",
       "ok": true,
       "count": 20,
       "detailFailures": 0
     }
   ],
   "jobs": [
-    {
-      "id": "alljobs:15341",
-      "org": "Office of the Superintendent of Police, Lalmonirhat(SPOLALMONIRHAT)",
-      "title": "সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর",
-      "titleEn": "Stenographer-cum-Computer Operator",
-      "vacancy": "1",
-      "minAge": 18,
-      "maxAge": 32,
-      "startDate": "2026-11-18",
-      "memoNo": "3890/E",
-      "districtOfficeHint": "",
-      "sector": "govt",
-      "gradeGroup": "g11-13",
-      "gradeLabel": "~Grade 11–13",
-      "deadlineAt": "2026-12-17T17:00:00+06:00",
-      "deadlineDate": "2026-12-17",
-      "applyUrl": "https://splalmonirhat.teletalk.com.bd/",
-      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794888930302.pdf",
-      "sourceUrl": "https://splalmonirhat.teletalk.com.bd/",
-      "sourceName": "Alljobs by Teletalk",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
-    },
-    {
-      "id": "alljobs:15342",
-      "org": "Office of the Superintendent of Police, Lalmonirhat(SPOLALMONIRHAT)",
-      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
-      "titleEn": "Steno Typist-cum-Computer Operator",
-      "vacancy": "2",
-      "minAge": 18,
-      "maxAge": 32,
-      "startDate": "2026-11-18",
-      "memoNo": "3890/E",
-      "districtOfficeHint": "",
-      "sector": "govt",
-      "gradeGroup": "g11-13",
-      "gradeLabel": "~Grade 11–13",
-      "deadlineAt": "2026-12-17T17:00:00+06:00",
-      "deadlineDate": "2026-12-17",
-      "applyUrl": "https://splalmonirhat.teletalk.com.bd/",
-      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794889000615.pdf",
-      "sourceUrl": "https://splalmonirhat.teletalk.com.bd/",
-      "sourceName": "Alljobs by Teletalk",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
-    },
-    {
-      "id": "alljobs:15343",
-      "org": "Office of the Superintendent of Police, Lalmonirhat(SPOLALMONIRHAT)",
-      "title": "অফিস সহকারী- কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "titleEn": "Office Assistant-cum-Computer Typist",
-      "vacancy": "2",
-      "minAge": 18,
-      "maxAge": 32,
-      "startDate": "2026-11-18",
-      "memoNo": "3890/E",
-      "districtOfficeHint": "",
-      "sector": "govt",
-      "gradeGroup": "g14-16",
-      "gradeLabel": "~Grade 14–16",
-      "deadlineAt": "2026-12-17T17:00:00+06:00",
-      "deadlineDate": "2026-12-17",
-      "applyUrl": "https://splalmonirhat.teletalk.com.bd/",
-      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794889115907.pdf",
-      "sourceUrl": "https://splalmonirhat.teletalk.com.bd/",
-      "sourceName": "Alljobs by Teletalk",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
-    },
-    {
-      "id": "alljobs:15344",
-      "org": "Divisional Commissioner's Office, Khulna(DCK)",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
-      "titleEn": "Office Assistant-cum-Computer Typist",
-      "vacancy": "6",
-      "minAge": 18,
-      "maxAge": 32,
-      "startDate": "2026-11-19",
-      "memoNo": "05.44.0000.000.005.07.0028.26.592(100)",
-      "districtOfficeHint": "",
-      "sector": "govt",
-      "gradeGroup": "g14-16",
-      "gradeLabel": "~Grade 14–16",
-      "deadlineAt": "2026-12-17T17:00:00+06:00",
-      "deadlineDate": "2026-12-17",
-      "applyUrl": "https://divcomkhul.teletalk.com.bd/",
-      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794900526635.pdf",
-      "sourceUrl": "https://divcomkhul.teletalk.com.bd/",
-      "sourceName": "Alljobs by Teletalk",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
-    },
-    {
-      "id": "alljobs:15347",
-      "org": "DC Office Jashore(DCJASHORE)",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "titleEn": "Office Assistant-cum-Computer Typist",
-      "vacancy": "13",
-      "minAge": 18,
-      "maxAge": 32,
-      "startDate": "2026-11-17",
-      "memoNo": "05.44.4100.005.16.001.26.1410",
-      "districtOfficeHint": "Other District Office — check quota",
-      "sector": "govt",
-      "gradeGroup": "g14-16",
-      "gradeLabel": "~Grade 14–16",
-      "deadlineAt": "2026-12-17T17:00:00+06:00",
-      "deadlineDate": "2026-12-17",
-      "applyUrl": "https://dcjashore.teletalk.com.bd/",
-      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794908294932.pdf",
-      "sourceUrl": "https://dcjashore.teletalk.com.bd/",
-      "sourceName": "Alljobs by Teletalk",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
-    },
     {
       "id": "alljobs:15355",
       "org": "Bangladesh Petroleum Corporation(BPC)",
@@ -2942,7 +2812,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:33cc7a056941",
@@ -2961,7 +2831,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:358fc845d6bc",
@@ -2980,7 +2850,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:3fba76efdf2d",
@@ -2999,7 +2869,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:5a64109b20b0",
@@ -3018,7 +2888,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:604deaa8a39b",
@@ -3037,7 +2907,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:62bfac63f2ab",
@@ -3056,7 +2926,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:8ac2ebae2d73",
@@ -3075,7 +2945,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:8afa41db0261",
@@ -3094,7 +2964,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:8bf26d8fd1ae",
@@ -3113,7 +2983,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:8fe1a4046e19",
@@ -3132,7 +3002,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:98e36eb9657f",
@@ -3151,7 +3021,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:9d0ed14f4257",
@@ -3170,7 +3040,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:ba64f28308d8",
@@ -3189,7 +3059,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:c258365a5334",
@@ -3208,7 +3078,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:d62a2f019e50",
@@ -3227,7 +3097,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:d71b0affced5",
@@ -3246,7 +3116,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:f8623af03c88",
@@ -3265,7 +3135,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:f8aead381822",
@@ -3284,7 +3154,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bbari:f920c3242393",
@@ -3303,7 +3173,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:24e804680feb",
@@ -3322,7 +3192,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:3235d2cd950f",
@@ -3341,7 +3211,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:39b68e489695",
@@ -3360,7 +3230,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:424507f43a6d",
@@ -3379,7 +3249,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:454a5d3d52ee",
@@ -3398,7 +3268,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:5756406b8995",
@@ -3417,7 +3287,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:92b36f801817",
@@ -3436,7 +3306,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:b585d5f46481",
@@ -3455,7 +3325,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:d838ae8e8fac",
@@ -3474,7 +3344,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "bdgj:fbc4e1c50994",
@@ -3493,7 +3363,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:01701ec682bf",
@@ -3512,7 +3382,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:055412f256df",
@@ -3531,7 +3401,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:0aa5c06dc393",
@@ -3550,7 +3420,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:1c1e06de2bf9",
@@ -3569,7 +3439,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:1e3f3e585b34",
@@ -3588,7 +3458,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:2789a6accbfa",
@@ -3607,7 +3477,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:297b6433b099",
@@ -3626,7 +3496,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:35ef83f896f7",
@@ -3645,7 +3515,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:6239c56f5b73",
@@ -3664,7 +3534,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:746675df761a",
@@ -3683,7 +3553,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:753d07b49761",
@@ -3702,7 +3572,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:7596294f48ef",
@@ -3721,7 +3591,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:8c35dc92dbcd",
@@ -3740,7 +3610,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:8ee327c8b46e",
@@ -3759,7 +3629,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:a6e57d362df8",
@@ -3778,7 +3648,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:c15b2193e004",
@@ -3797,7 +3667,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:e61627b5f785",
@@ -3816,7 +3686,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:f465a54b5d45",
@@ -3835,7 +3705,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
       "id": "lmcq:ffd507cbeb75",
@@ -3854,12 +3724,12 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     },
     {
-      "id": "palo:12ce8199dac7",
+      "id": "palo:15858e32a32a",
       "org": "Prothom Alo Chakri",
-      "title": "ভুয়া নিয়োগপত্র দেখিয়ে কাজি, \nরিটে তথ্য গোপন করায় লাখ টাকা জরিমানা",
+      "title": "চাকরির পাশাপাশি এআই নিয়ে মাস্টার্স ঢাকা বিশ্ববিদ্যালয়ে, খরচ ৩ লাখ ১৪ হাজারে",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -3867,51 +3737,13 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/bangladesh/iafuumyhho",
+      "sourceUrl": "https://www.prothomalo.com/education/admission/okdral2hce",
       "sourceName": "Prothom Alo Chakri",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
-    },
-    {
-      "id": "palo:7deeeaa184f5",
-      "org": "Prothom Alo Chakri",
-      "title": "৫০তম বিসিএস: রিচয়েজ ফরম মূল্যায়ন ও সম্পূরক ফলের দাবিতে সংবাদ সম্মেলন",
-      "sector": "unknown",
-      "gradeGroup": "unknown",
-      "gradeLabel": null,
-      "deadlineAt": null,
-      "deadlineDate": null,
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/chakri/employment/ktpli9l8vw",
-      "sourceName": "Prothom Alo Chakri",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
-    },
-    {
-      "id": "palo:d6a2a8f80af5",
-      "org": "Prothom Alo Chakri",
-      "title": "আগামী পাঁচ বছরে কোথায় চাকরি বাড়বে, কোথায় কমবে",
-      "sector": "unknown",
-      "gradeGroup": "unknown",
-      "gradeLabel": null,
-      "deadlineAt": null,
-      "deadlineDate": null,
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/video/business/ckhy9bs5h1",
-      "sourceName": "Prothom Alo Chakri",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+      "lastCheckedAt": "2026-12-18T03:59:53.855142+06:00"
     }
   ]
 }
