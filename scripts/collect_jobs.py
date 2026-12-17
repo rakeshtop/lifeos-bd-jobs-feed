@@ -81,7 +81,7 @@ def safe_http_url(value, base=None):
     raw = str(value).strip()
     candidate = urljoin(base.rstrip("/") + "/", raw) if base else raw
     parsed = urlparse(candidate)
-    return candidate if parsed.scheme in ("https", "http") and parsed.netloc else None
+    return candidate if parsed.scheme in ("https:", "http") and parsed.netloc else None
 
 
 def raw_http_get(url, timeout=25):
@@ -232,7 +232,8 @@ def collect_alljobs(now, previous):
             old = previous.get(stable_id)
             last_chk = parse_api_timestamp(old.get("lastCheckedAt")) if old else None
             age = (now - last_chk) if last_chk else None
-            if old and age is not None and timedelta(0) <= age < DETAIL_CACHE_TTL:
+            has_v2_fields = bool(old and ("memoNo" in old or "vacancy" in old or "titleEn" in old))
+            if old and has_v2_fields and age is not None and timedelta(0) <= age < DETAIL_CACHE_TTL:
                 jobs[stable_id] = old
                 continue
 
@@ -247,11 +248,15 @@ def collect_alljobs(now, previous):
                         jobs[stable_id] = old
                     continue
 
-                title = unicodedata.normalize("NFC", (detail.get("job_title_bn") or detail.get("job_title") or brief_title).strip())
-                if title and not RELEVANT_TITLE_RE.search(title):
+                title_bn = unicodedata.normalize("NFC", (detail.get("job_title_bn") or "").strip())
+                title_en = unicodedata.normalize("NFC", (detail.get("job_title") or "").strip())
+                title = title_bn or title_en or brief_title
+                combined_title = f"{title_bn} {title_en}".strip()
+                if combined_title and not RELEVANT_TITLE_RE.search(combined_title):
                     continue
 
                 rel = detail.get("job_utilities_govtorganization") or {}
+                resolved_org = (rel.get("name") or org_name).strip()
                 raw_dl = detail.get("deadline_date")
                 dl_dt = parse_api_timestamp(raw_dl)
                 dl_date = dl_dt.date().isoformat() if dl_dt else None
@@ -260,17 +265,64 @@ def collect_alljobs(now, previous):
                     if m_d:
                         dl_date = valid_ymd(m_d.group(1), m_d.group(2), m_d.group(3))
 
+                raw_start = detail.get("published_date") or detail.get("advertisement_published_date")
+                st_dt = parse_api_timestamp(raw_start)
+                start_date = st_dt.date().isoformat() if st_dt else None
+                if not start_date and raw_start:
+                    m_s = re.match(r"^(\d{4})-(\d{2})-(\d{2})", str(raw_start).strip())
+                    if m_s:
+                        start_date = valid_ymd(m_s.group(1), m_s.group(2), m_s.group(3))
+
                 apply_url = safe_http_url(detail.get("application_site"))
-                notice_url = safe_http_url(detail.get("advertisement_file"), ALLJOBS_BASE)
+                raw_adv = str(detail.get("advertisement_file") or "").strip()
+                if raw_adv and not re.match(r"^https?://", raw_adv, re.I):
+                    adv_path = raw_adv.lstrip("/")
+                    if not adv_path.startswith("media/"):
+                        adv_path = f"media/{adv_path}"
+                    notice_url = safe_http_url(f"{ALLJOBS_BASE}/{adv_path}")
+                else:
+                    notice_url = safe_http_url(raw_adv, ALLJOBS_BASE)
                 source_url = safe_http_url(detail.get("job_source")) or apply_url or f"{ALLJOBS_BASE}/jobs/government"
+
+                raw_vac = str(detail.get("vacancy") or "").strip()
+                vacancy = str(int(raw_vac)) if (raw_vac.isdigit() and int(raw_vac) > 0 and not detail.get("vacancy_not_specific")) else ""
+                min_age = detail.get("min_age") if isinstance(detail.get("min_age"), int) else None
+                max_age = detail.get("max_age") if isinstance(detail.get("max_age"), int) else None
+                memo_no = re.sub(r"\s+", " ", str(detail.get("advertisement_no") or "")).strip()
+
+                # Standard BD Govt Pay-Scale grade hint from official post title (honest ~ prefix)
+                t_low = combined_title.lower()
+                grade_group, grade_label, diploma_only = "unknown", None, None
+                if re.search(r"(?:sub[- ]?assistant\s+engineer|\bsae\b|junior\s+instructor|উপ-সহকারী\s*প্রকৌশলী|জুনিয়র\s*ইনস্ট্রাক্টর)", t_low):
+                    grade_group, grade_label, diploma_only = "g10", "~Grade 10", True
+                elif re.search(r"(?:assistant\s+programmer|assistant\s+engineer|system\s+analyst|\bprogrammer\b|ict\s+officer|সহকারী\s*প্রোগ্রামার|সহকারী\s*প্রকৌশলী)", t_low):
+                    grade_group, grade_label = "g9", "~Grade 9"
+                elif re.search(r"(?:computer\s+operator|data\s*entry|technician|কম্পিউটার\s*অপারেটর|ডাটা\s*এন্ট্রি|টেকনিশিয়ান)", t_low):
+                    grade_group, grade_label = "g11-13", "~Grade 11–13"
+                elif re.search(r"(?:typist|office\s+assistant|মুদ্রাক্ষরিক|অফিস\s*সহকারী)", t_low):
+                    grade_group, grade_label = "g14-16", "~Grade 14–16"
+
+                # Flag single-district offices outside Gaibandha/Rangpur as a quiet hint
+                org_low = resolved_org.lower()
+                district_hint = ""
+                if re.search(r"(?:civil\s+surgeon|deputy\s+commissioner|dc\s+office|district\s+judge|appeal\s+zone|জেলা\s*প্রশাসক|সিভিল\s*সার্জন)", org_low):
+                    if not re.search(r"(?:gaibandha|গাইবান্ধা)", org_low):
+                        district_hint = "Other District Office — check quota"
 
                 jobs[stable_id] = {
                     "id": stable_id,
-                    "org": (rel.get("name") or org_name).strip(),
+                    "org": resolved_org,
                     "title": title,
+                    "titleEn": title_en if title_en and title_en != title else "",
+                    "vacancy": vacancy,
+                    "minAge": min_age,
+                    "maxAge": max_age,
+                    "startDate": start_date,
+                    "memoNo": memo_no,
+                    "districtOfficeHint": district_hint,
                     "sector": "govt",
-                    "gradeGroup": "unknown",
-                    "gradeLabel": None,
+                    "gradeGroup": grade_group,
+                    "gradeLabel": grade_label,
                     "deadlineAt": dl_dt.isoformat() if (dl_dt and (dl_dt.hour or dl_dt.minute)) else None,
                     "deadlineDate": dl_date,
                     "applyUrl": apply_url,
@@ -279,8 +331,8 @@ def collect_alljobs(now, previous):
                     "sourceName": "Alljobs by Teletalk",
                     "verificationStatus": "unverified",
                     "districtStatus": "verify",
-                    "districtNote": "Alljobs API does not state district quota — verify official PDF",
-                    "diplomaOnly": None,
+                    "districtNote": "",
+                    "diplomaOnly": diploma_only,
                     "lastCheckedAt": now.isoformat(),
                 }
             except Exception as exc:
@@ -475,4 +527,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
