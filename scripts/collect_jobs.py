@@ -18,6 +18,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 from functools import lru_cache
+from http.client import IncompleteRead
 from pathlib import Path
 from urllib import robotparser
 from urllib.error import HTTPError, URLError
@@ -81,7 +82,7 @@ def safe_http_url(value, base=None):
     raw = str(value).strip()
     candidate = urljoin(base.rstrip("/") + "/", raw) if base else raw
     parsed = urlparse(candidate)
-    return candidate if parsed.scheme in ("https:", "http") and parsed.netloc else None
+    return candidate if parsed.scheme in ("https", "http") and parsed.netloc else None
 
 
 def raw_http_get(url, timeout=25):
@@ -90,6 +91,12 @@ def raw_http_get(url, timeout=25):
         try:
             with urlopen(req, timeout=timeout) as resp:
                 return resp.read().decode("utf-8", errors="replace")
+        except IncompleteRead as exc:
+            if exc.partial and len(exc.partial) > 2048:
+                return exc.partial.decode("utf-8", errors="replace")
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
         except HTTPError as exc:
             if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
                 time.sleep(2 ** attempt)
@@ -232,7 +239,7 @@ def collect_alljobs(now, previous):
             old = previous.get(stable_id)
             last_chk = parse_api_timestamp(old.get("lastCheckedAt")) if old else None
             age = (now - last_chk) if last_chk else None
-            has_v2_fields = bool(old and ("memoNo" in old or "vacancy" in old or "titleEn" in old))
+            has_v2_fields = bool(old and old.get("noticeUrl") and ("memoNo" in old or "vacancy" in old or "titleEn" in old))
             if old and has_v2_fields and age is not None and timedelta(0) <= age < DETAIL_CACHE_TTL:
                 jobs[stable_id] = old
                 continue
@@ -289,6 +296,8 @@ def collect_alljobs(now, previous):
                 min_age = detail.get("min_age") if isinstance(detail.get("min_age"), int) else None
                 max_age = detail.get("max_age") if isinstance(detail.get("max_age"), int) else None
                 memo_no = re.sub(r"\s+", " ", str(detail.get("advertisement_no") or "")).strip()
+                if memo_no.lower() in ("n/a", "na", "none", "-"):
+                    memo_no = ""
 
                 # Standard BD Govt Pay-Scale grade hint from official post title (honest ~ prefix)
                 t_low = combined_title.lower()
