@@ -1,37 +1,41 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:41:16.607571+06:00",
+  "generatedAt": "2026-12-17T22:55:50.809552+06:00",
   "sources": [
     {
       "id": "alljobs",
-      "checkedAt": "2026-12-17T22:41:16.607571+06:00",
+      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
       "ok": true,
       "count": 111,
       "detailFailures": 0
     },
     {
       "id": "prothomalo_chakri",
-      "checkedAt": "2026-12-17T22:41:16.607571+06:00",
-      "ok": false,
-      "preserved": 2
+      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "ok": true,
+      "count": 3,
+      "detailFailures": 0
     },
     {
       "id": "bdgovtjob_rss",
-      "checkedAt": "2026-12-17T22:41:16.607571+06:00",
-      "ok": false,
-      "preserved": 10
+      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "ok": true,
+      "count": 10,
+      "detailFailures": 0
     },
     {
       "id": "livemcq_cat",
-      "checkedAt": "2026-12-17T22:41:16.607571+06:00",
-      "ok": false,
-      "preserved": 19
+      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "ok": true,
+      "count": 20,
+      "detailFailures": 0
     },
     {
       "id": "biddabari_list",
-      "checkedAt": "2026-12-17T22:41:16.607571+06:00",
-      "ok": false,
-      "preserved": 20
+      "checkedAt": "2026-12-17T22:55:50.809552+06:00",
+      "ok": true,
+      "count": 20,
+      "detailFailures": 0
     }
   ],
   "jobs": [
@@ -51,15 +55,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-17T17:00:00+06:00",
       "deadlineDate": "2026-12-17",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://splalmonirhat.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794888930302.pdf",
+      "sourceUrl": "https://splalmonirhat.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15342",
@@ -77,15 +81,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-17T17:00:00+06:00",
       "deadlineDate": "2026-12-17",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://splalmonirhat.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794889000615.pdf",
+      "sourceUrl": "https://splalmonirhat.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15343",
@@ -103,15 +107,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-17T17:00:00+06:00",
       "deadlineDate": "2026-12-17",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://splalmonirhat.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794889115907.pdf",
+      "sourceUrl": "https://splalmonirhat.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15344",
@@ -129,15 +133,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-17T17:00:00+06:00",
       "deadlineDate": "2026-12-17",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://divcomkhul.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794900526635.pdf",
+      "sourceUrl": "https://divcomkhul.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15347",
@@ -155,15 +159,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-17T17:00:00+06:00",
       "deadlineDate": "2026-12-17",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dcjashore.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794908294932.pdf",
+      "sourceUrl": "https://dcjashore.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15355",
@@ -181,15 +185,15 @@
       "gradeLabel": "~Grade 9",
       "deadlineAt": "2026-12-19T17:00:00+06:00",
       "deadlineDate": "2026-12-19",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bpc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794996028117.pdf",
+      "sourceUrl": "https://bpc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15361",
@@ -207,15 +211,15 @@
       "gradeLabel": "~Grade 9",
       "deadlineAt": "2026-12-19T17:00:00+06:00",
       "deadlineDate": "2026-12-19",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bpc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794996444226.pdf",
+      "sourceUrl": "https://bpc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15365",
@@ -233,15 +237,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-19T17:00:00+06:00",
       "deadlineDate": "2026-12-19",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bpc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1794996707843.pdf",
+      "sourceUrl": "https://bpc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15502",
@@ -259,15 +263,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://msw.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796004774116.pdf",
+      "sourceUrl": "https://msw.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15503",
@@ -285,15 +289,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://msw.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796004850202.pdf",
+      "sourceUrl": "https://msw.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15505",
@@ -311,15 +315,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://msw.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796004988708.pdf",
+      "sourceUrl": "https://msw.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15506",
@@ -337,15 +341,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://msw.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796005078801.pdf",
+      "sourceUrl": "https://msw.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15507",
@@ -363,15 +367,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://msw.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796005143756.pdf",
+      "sourceUrl": "https://msw.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15510",
@@ -389,15 +393,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://katax.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796006016263.pdf",
+      "sourceUrl": "https://katax.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15512",
@@ -415,15 +419,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://katax.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796006173258.pdf",
+      "sourceUrl": "https://katax.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15584",
@@ -441,15 +445,15 @@
       "gradeLabel": "~Grade 9",
       "deadlineAt": "2026-12-20T17:00:00+06:00",
       "deadlineDate": "2026-12-20",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://rda.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796092644996.pdf",
+      "sourceUrl": "https://rda.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15367",
@@ -467,15 +471,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-21T17:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://ccb.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795060171472.pdf",
+      "sourceUrl": "https://ccb.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15387",
@@ -493,15 +497,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-21T16:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax10.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795074891273.pdf",
+      "sourceUrl": "https://tax10.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15388",
@@ -519,15 +523,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-21T16:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax10.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795074977635.pdf",
+      "sourceUrl": "https://tax10.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15428",
@@ -545,15 +549,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-21T16:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax24.teletalk.com.bd/tax24_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795684826163.pdf",
+      "sourceUrl": "https://tax24.teletalk.com.bd/tax24_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15429",
@@ -571,15 +575,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-21T16:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax24.teletalk.com.bd/tax24_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795684924713.pdf",
+      "sourceUrl": "https://tax24.teletalk.com.bd/tax24_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15576",
@@ -597,15 +601,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-21T17:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dgi.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796031593707.pdf",
+      "sourceUrl": "https://dgi.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15579",
@@ -623,15 +627,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-21T17:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dgi.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796031791139.pdf",
+      "sourceUrl": "https://dgi.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15580",
@@ -649,15 +653,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-21T17:00:00+06:00",
       "deadlineDate": "2026-12-21",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dgi.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796031883213.pdf",
+      "sourceUrl": "https://dgi.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15604",
@@ -676,14 +680,14 @@
       "deadlineAt": "2026-12-22T17:00:00+06:00",
       "deadlineDate": "2026-12-22",
       "applyUrl": "http://syltax.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796182045590.pdf",
       "sourceUrl": "http://syltax.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15607",
@@ -702,14 +706,14 @@
       "deadlineAt": "2026-12-22T17:00:00+06:00",
       "deadlineDate": "2026-12-22",
       "applyUrl": "http://syltax.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796182236346.pdf",
       "sourceUrl": "http://syltax.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15608",
@@ -728,14 +732,14 @@
       "deadlineAt": "2026-12-22T17:00:00+06:00",
       "deadlineDate": "2026-12-22",
       "applyUrl": "http://syltax.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796182297760.pdf",
       "sourceUrl": "http://syltax.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15610",
@@ -753,15 +757,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-23T17:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax23.teletalk.com.bd/tax23_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796186091612.pdf",
+      "sourceUrl": "https://tax23.teletalk.com.bd/tax23_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15614",
@@ -779,15 +783,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-23T17:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax23.teletalk.com.bd/tax23_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796186373831.pdf",
+      "sourceUrl": "https://tax23.teletalk.com.bd/tax23_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15615",
@@ -805,15 +809,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-23T17:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax23.teletalk.com.bd/tax23_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796186526200.pdf",
+      "sourceUrl": "https://tax23.teletalk.com.bd/tax23_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15621",
@@ -824,22 +828,22 @@
       "minAge": 18,
       "maxAge": 32,
       "startDate": "2026-12-03",
-      "memoNo": "N/A",
+      "memoNo": "",
       "districtOfficeHint": "",
       "sector": "govt",
       "gradeGroup": "g9",
       "gradeLabel": "~Grade 9",
       "deadlineAt": "2026-12-23T20:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://ndr.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796273786996.pdf",
+      "sourceUrl": "https://ndr.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15623",
@@ -850,22 +854,22 @@
       "minAge": 18,
       "maxAge": 32,
       "startDate": "2026-12-03",
-      "memoNo": "N/A",
+      "memoNo": "",
       "districtOfficeHint": "",
       "sector": "govt",
       "gradeGroup": "g11-13",
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-23T20:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://ndr.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796273943345.pdf",
+      "sourceUrl": "https://ndr.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15624",
@@ -876,22 +880,22 @@
       "minAge": 18,
       "maxAge": 32,
       "startDate": "2026-12-03",
-      "memoNo": "N/A",
+      "memoNo": "",
       "districtOfficeHint": "",
       "sector": "govt",
       "gradeGroup": "g11-13",
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-23T20:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://ndr.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796274027383.pdf",
+      "sourceUrl": "https://ndr.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15626",
@@ -902,22 +906,22 @@
       "minAge": 18,
       "maxAge": 32,
       "startDate": "2026-12-03",
-      "memoNo": "N/A",
+      "memoNo": "",
       "districtOfficeHint": "",
       "sector": "govt",
       "gradeGroup": "g11-13",
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-23T20:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://ndr.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796274172821.pdf",
+      "sourceUrl": "https://ndr.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15628",
@@ -928,22 +932,22 @@
       "minAge": 18,
       "maxAge": 32,
       "startDate": "2026-12-03",
-      "memoNo": "N/A",
+      "memoNo": "",
       "districtOfficeHint": "",
       "sector": "govt",
       "gradeGroup": "g11-13",
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-23T20:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://ndr.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796274314030.pdf",
+      "sourceUrl": "https://ndr.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15630",
@@ -954,22 +958,22 @@
       "minAge": 18,
       "maxAge": 32,
       "startDate": "2026-12-03",
-      "memoNo": "N/A",
+      "memoNo": "",
       "districtOfficeHint": "",
       "sector": "govt",
       "gradeGroup": "g14-16",
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-23T20:00:00+06:00",
       "deadlineDate": "2026-12-23",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://ndr.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796274468465.pdf",
+      "sourceUrl": "https://ndr.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15397",
@@ -988,14 +992,14 @@
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
       "applyUrl": "http://divcombsl.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795496880083.pdf",
       "sourceUrl": "http://divcombsl.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15515",
@@ -1013,15 +1017,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796019989706.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15529",
@@ -1039,15 +1043,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024363780.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15540",
@@ -1065,15 +1069,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025238800.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15547",
@@ -1091,15 +1095,15 @@
       "gradeLabel": null,
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027146665.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15556",
@@ -1117,15 +1121,15 @@
       "gradeLabel": null,
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027965012.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15559",
@@ -1143,15 +1147,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028186650.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15567",
@@ -1169,15 +1173,15 @@
       "gradeLabel": null,
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028748393.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15572",
@@ -1195,15 +1199,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-24T17:00:00+06:00",
       "deadlineDate": "2026-12-24",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796029089744.pdf",
+      "sourceUrl": "https://biam.teletalk.com.bd/biam2026/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15418",
@@ -1221,15 +1225,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-25T16:00:00+06:00",
       "deadlineDate": "2026-12-25",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795661101216.pdf",
+      "sourceUrl": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15419",
@@ -1247,15 +1251,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-25T16:00:00+06:00",
       "deadlineDate": "2026-12-25",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795661178695.pdf",
+      "sourceUrl": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15420",
@@ -1273,15 +1277,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-25T16:00:00+06:00",
       "deadlineDate": "2026-12-25",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795661254463.pdf",
+      "sourceUrl": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15636",
@@ -1299,15 +1303,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-28T15:00:00+06:00",
       "deadlineDate": "2026-12-28",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://sylvat.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796279809472.pdf",
+      "sourceUrl": "https://sylvat.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15637",
@@ -1325,15 +1329,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-28T15:00:00+06:00",
       "deadlineDate": "2026-12-28",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://sylvat.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796279935746.pdf",
+      "sourceUrl": "https://sylvat.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15431",
@@ -1351,15 +1355,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795937551787.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15432",
@@ -1377,15 +1381,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795937643966.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15433",
@@ -1403,15 +1407,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795937732326.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15448",
@@ -1429,15 +1433,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795939037981.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15449",
@@ -1455,15 +1459,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795939115802.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15450",
@@ -1481,15 +1485,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795939193823.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15451",
@@ -1507,15 +1511,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795939285872.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15452",
@@ -1533,15 +1537,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795939380558.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15453",
@@ -1559,15 +1563,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://pmgcc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1795939497534.pdf",
+      "sourceUrl": "https://pmgcc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15668",
@@ -1585,15 +1589,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax8.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796799948477.pdf",
+      "sourceUrl": "https://tax8.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15669",
@@ -1611,15 +1615,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-30T17:00:00+06:00",
       "deadlineDate": "2026-12-30",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://tax8.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796800022073.pdf",
+      "sourceUrl": "https://tax8.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15645",
@@ -1637,15 +1641,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dcrajshahi.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796552296270.pdf",
+      "sourceUrl": "https://dcrajshahi.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15650",
@@ -1663,15 +1667,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://acc.teletalk.com.bd/acc_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796696535477.pdf",
+      "sourceUrl": "https://acc.teletalk.com.bd/acc_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15651",
@@ -1689,15 +1693,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://acc.teletalk.com.bd/acc_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796696600556.pdf",
+      "sourceUrl": "https://acc.teletalk.com.bd/acc_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15652",
@@ -1715,15 +1719,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://acc.teletalk.com.bd/acc_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796696671735.pdf",
+      "sourceUrl": "https://acc.teletalk.com.bd/acc_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15674",
@@ -1741,15 +1745,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dme.teletalk.com.bd/dme_2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796873764384.pdf",
+      "sourceUrl": "https://dme.teletalk.com.bd/dme_2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15677",
@@ -1767,15 +1771,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T16:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://hed.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796876615267.pdf",
+      "sourceUrl": "https://hed.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15678",
@@ -1793,15 +1797,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T16:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://hed.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796876752505.pdf",
+      "sourceUrl": "https://hed.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15680",
@@ -1819,15 +1823,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-31T16:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://hed.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796876973770.pdf",
+      "sourceUrl": "https://hed.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15784",
@@ -1845,15 +1849,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bbs.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797328188589.pdf",
+      "sourceUrl": "https://bbs.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15787",
@@ -1871,15 +1875,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bbs.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797328427094.pdf",
+      "sourceUrl": "https://bbs.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15792",
@@ -1897,15 +1901,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bbs.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797328735315.pdf",
+      "sourceUrl": "https://bbs.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15793",
@@ -1923,15 +1927,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bbs.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797328803367.pdf",
+      "sourceUrl": "https://bbs.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15819",
@@ -1950,14 +1954,14 @@
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
       "applyUrl": "http://csjashore.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797482990420.pdf",
       "sourceUrl": "http://csjashore.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15820",
@@ -1976,14 +1980,14 @@
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
       "applyUrl": "http://csjashore.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483064652.pdf",
       "sourceUrl": "http://csjashore.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15822",
@@ -2002,14 +2006,14 @@
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
       "applyUrl": "http://csjashore.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483187294.pdf",
       "sourceUrl": "http://csjashore.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15824",
@@ -2028,14 +2032,14 @@
       "deadlineAt": "2026-12-31T17:00:00+06:00",
       "deadlineDate": "2026-12-31",
       "applyUrl": "http://csjashore.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483312479.pdf",
       "sourceUrl": "http://csjashore.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15696",
@@ -2053,15 +2057,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-04T17:00:00+06:00",
       "deadlineDate": "2027-01-04",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dcshariatpur.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797220713488.pdf",
+      "sourceUrl": "https://dcshariatpur.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15697",
@@ -2079,15 +2083,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-04T17:00:00+06:00",
       "deadlineDate": "2027-01-04",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dcshariatpur.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797220804021.pdf",
+      "sourceUrl": "https://dcshariatpur.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15776",
@@ -2105,15 +2109,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-05T17:00:00+06:00",
       "deadlineDate": "2027-01-05",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://sbc.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797310304009.pdf",
+      "sourceUrl": "https://sbc.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15798",
@@ -2131,15 +2135,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-06T17:00:00+06:00",
       "deadlineDate": "2027-01-06",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://gsb.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797480328876.pdf",
+      "sourceUrl": "https://gsb.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15800",
@@ -2157,15 +2161,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-06T17:00:00+06:00",
       "deadlineDate": "2027-01-06",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://gsb.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797480468996.pdf",
+      "sourceUrl": "https://gsb.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15802",
@@ -2183,15 +2187,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-06T17:00:00+06:00",
       "deadlineDate": "2027-01-06",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://gsb.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797480997447.pdf",
+      "sourceUrl": "https://gsb.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15655",
@@ -2209,15 +2213,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-07T17:00:00+06:00",
       "deadlineDate": "2027-01-07",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796710558414.pdf",
+      "sourceUrl": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15657",
@@ -2235,15 +2239,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-08T17:00:00+06:00",
       "deadlineDate": "2027-01-08",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dcnarail.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796893239459.pdf",
+      "sourceUrl": "https://dcnarail.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15661",
@@ -2261,15 +2265,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-08T17:00:00+06:00",
       "deadlineDate": "2027-01-08",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://digctg.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796720783690.pdf",
+      "sourceUrl": "https://digctg.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15703",
@@ -2287,15 +2291,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-10T17:00:00+06:00",
       "deadlineDate": "2027-01-10",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797233301067.pdf",
+      "sourceUrl": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15828",
@@ -2313,15 +2317,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-10T17:00:00+06:00",
       "deadlineDate": "2027-01-10",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://mora.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797492416728.pdf",
+      "sourceUrl": "https://mora.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15763",
@@ -2340,14 +2344,14 @@
       "deadlineAt": "2027-01-11T17:00:00+06:00",
       "deadlineDate": "2027-01-11",
       "applyUrl": "http://brri.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797302893636.pdf",
       "sourceUrl": "http://brri.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15767",
@@ -2366,14 +2370,14 @@
       "deadlineAt": "2027-01-11T17:00:00+06:00",
       "deadlineDate": "2027-01-11",
       "applyUrl": "http://brri.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797303320879.pdf",
       "sourceUrl": "http://brri.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15691",
@@ -2391,15 +2395,15 @@
       "gradeLabel": "~Grade 9",
       "deadlineAt": "2027-01-13T17:00:00+06:00",
       "deadlineDate": "2027-01-13",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://rnpl.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797217316259.pdf",
+      "sourceUrl": "https://rnpl.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15695",
@@ -2417,15 +2421,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-13T17:15:00+06:00",
       "deadlineDate": "2027-01-13",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://rnpl.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797217623870.pdf",
+      "sourceUrl": "https://rnpl.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15687",
@@ -2444,14 +2448,14 @@
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
       "applyUrl": "http://dcnoakhali.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797154305136.pdf",
       "sourceUrl": "http://dcnoakhali.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15688",
@@ -2470,14 +2474,14 @@
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
       "applyUrl": "http://dcnoakhali.teletalk.com.bd/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797154409110.pdf",
       "sourceUrl": "http://dcnoakhali.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15711",
@@ -2495,15 +2499,15 @@
       "gradeLabel": "~Grade 9",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797234233726.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15717",
@@ -2521,15 +2525,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797234648555.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15720",
@@ -2547,15 +2551,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797234864699.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15722",
@@ -2573,15 +2577,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235013901.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15723",
@@ -2599,15 +2603,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235086659.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15724",
@@ -2625,15 +2629,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235157232.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15725",
@@ -2651,15 +2655,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235232829.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15726",
@@ -2677,15 +2681,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235297563.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15727",
@@ -2703,15 +2707,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235374373.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15728",
@@ -2729,15 +2733,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235464140.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15729",
@@ -2755,15 +2759,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://bitac.teletalk.com.bd/bitac2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797235530034.pdf",
+      "sourceUrl": "https://bitac.teletalk.com.bd/bitac2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15747",
@@ -2781,15 +2785,15 @@
       "gradeLabel": null,
       "deadlineAt": "2027-01-14T17:00:00+06:00",
       "deadlineDate": "2027-01-14",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://erlb.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797245039975.pdf",
+      "sourceUrl": "https://erlb.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15702",
@@ -2807,15 +2811,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-15T17:00:00+06:00",
       "deadlineDate": "2027-01-15",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://dcchandpur.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797222099755.pdf",
+      "sourceUrl": "https://dcchandpur.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15779",
@@ -2833,15 +2837,15 @@
       "gradeLabel": "~Grade 11–13",
       "deadlineAt": "2027-01-16T17:00:00+06:00",
       "deadlineDate": "2027-01-16",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://spmanikganj.teletalk.com.bd/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797324275461.pdf",
+      "sourceUrl": "https://spmanikganj.teletalk.com.bd/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15638",
@@ -2860,14 +2864,14 @@
       "deadlineAt": "2027-01-17T23:45:00+06:00",
       "deadlineDate": "2027-01-17",
       "applyUrl": "http://dcfeni.teletalk.com.bd/dcfeni202608/",
-      "noticeUrl": null,
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796281096476.pdf",
       "sourceUrl": "http://dcfeni.teletalk.com.bd/dcfeni202608/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15686",
@@ -2885,15 +2889,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-18T23:45:00+06:00",
       "deadlineDate": "2027-01-18",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://spbandarban.teletalk.com.bd/index.php",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797138067017.pdf",
+      "sourceUrl": "https://spbandarban.teletalk.com.bd/index.php",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "alljobs:15737",
@@ -2911,15 +2915,15 @@
       "gradeLabel": "~Grade 14–16",
       "deadlineAt": "2027-01-19T17:00:00+06:00",
       "deadlineDate": "2027-01-19",
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://alljobs.teletalk.com.bd/jobs/government",
+      "applyUrl": "https://digraj.teletalk.com.bd/digraj2026/",
+      "noticeUrl": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797238007482.pdf",
+      "sourceUrl": "https://digraj.teletalk.com.bd/digraj2026/",
       "sourceName": "Alljobs by Teletalk",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:41:16.607571+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:08a2a5b3452b",
@@ -2938,7 +2942,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:33cc7a056941",
@@ -2957,7 +2961,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:358fc845d6bc",
@@ -2976,7 +2980,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:3fba76efdf2d",
@@ -2995,7 +2999,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:5a64109b20b0",
@@ -3014,7 +3018,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:604deaa8a39b",
@@ -3033,7 +3037,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:62bfac63f2ab",
@@ -3052,7 +3056,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:8ac2ebae2d73",
@@ -3071,7 +3075,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:8afa41db0261",
@@ -3090,7 +3094,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:8bf26d8fd1ae",
@@ -3109,7 +3113,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:8fe1a4046e19",
@@ -3128,7 +3132,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:98e36eb9657f",
@@ -3147,7 +3151,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:9d0ed14f4257",
@@ -3166,7 +3170,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:ba64f28308d8",
@@ -3185,7 +3189,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:c258365a5334",
@@ -3204,7 +3208,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:d62a2f019e50",
@@ -3223,7 +3227,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:d71b0affced5",
@@ -3242,7 +3246,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:f8623af03c88",
@@ -3261,7 +3265,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:f8aead381822",
@@ -3280,7 +3284,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bbari:f920c3242393",
@@ -3299,7 +3303,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:24e804680feb",
@@ -3318,7 +3322,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:3235d2cd950f",
@@ -3337,7 +3341,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:39b68e489695",
@@ -3356,7 +3360,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:424507f43a6d",
@@ -3375,7 +3379,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:454a5d3d52ee",
@@ -3394,7 +3398,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:5756406b8995",
@@ -3413,7 +3417,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:92b36f801817",
@@ -3432,7 +3436,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:b585d5f46481",
@@ -3451,7 +3455,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:d838ae8e8fac",
@@ -3470,7 +3474,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "bdgj:fbc4e1c50994",
@@ -3489,7 +3493,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:01701ec682bf",
@@ -3508,7 +3512,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:055412f256df",
@@ -3527,7 +3531,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:0aa5c06dc393",
@@ -3546,7 +3550,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:1c1e06de2bf9",
@@ -3565,7 +3569,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:1e3f3e585b34",
@@ -3584,7 +3588,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:2789a6accbfa",
@@ -3603,7 +3607,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:297b6433b099",
@@ -3622,7 +3626,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:35ef83f896f7",
@@ -3641,7 +3645,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:6239c56f5b73",
@@ -3660,7 +3664,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:746675df761a",
@@ -3679,7 +3683,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:753d07b49761",
@@ -3698,7 +3702,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:7596294f48ef",
@@ -3717,7 +3721,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:8c35dc92dbcd",
@@ -3736,7 +3740,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:8ee327c8b46e",
@@ -3755,7 +3759,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:a6e57d362df8",
@@ -3774,7 +3778,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:c15b2193e004",
@@ -3793,7 +3797,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:e61627b5f785",
@@ -3812,7 +3816,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:f465a54b5d45",
@@ -3831,7 +3835,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "lmcq:ffd507cbeb75",
@@ -3850,7 +3854,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "palo:12ce8199dac7",
@@ -3869,7 +3873,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     },
     {
       "id": "palo:7deeeaa184f5",
@@ -3888,7 +3892,26 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-17T22:18:55.977701+06:00"
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
+    },
+    {
+      "id": "palo:d6a2a8f80af5",
+      "org": "Prothom Alo Chakri",
+      "title": "আগামী পাঁচ বছরে কোথায় চাকরি বাড়বে, কোথায় কমবে",
+      "sector": "unknown",
+      "gradeGroup": "unknown",
+      "gradeLabel": null,
+      "deadlineAt": null,
+      "deadlineDate": null,
+      "applyUrl": null,
+      "noticeUrl": null,
+      "sourceUrl": "https://www.prothomalo.com/video/business/ckhy9bs5h1",
+      "sourceName": "Prothom Alo Chakri",
+      "verificationStatus": "unverified",
+      "districtStatus": "verify",
+      "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
+      "diplomaOnly": null,
+      "lastCheckedAt": "2026-12-17T22:55:50.809552+06:00"
     }
   ]
 }
