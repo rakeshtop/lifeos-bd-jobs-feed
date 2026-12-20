@@ -1,37 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T03:13:18.224642+06:00",
+  "generatedAt": "2026-12-20T10:52:35.407244+06:00",
   "sources": [
     {
       "id": "alljobs",
-      "checkedAt": "2026-12-20T03:13:18.224642+06:00",
+      "checkedAt": "2026-12-20T10:52:35.407244+06:00",
       "ok": false,
-      "count": 103,
-      "detailFailures": 32
+      "preserved": 103
     },
     {
       "id": "prothomalo_chakri",
-      "checkedAt": "2026-12-20T03:13:18.224642+06:00",
-      "ok": false,
-      "preserved": 2
+      "checkedAt": "2026-12-20T10:52:35.407244+06:00",
+      "ok": true,
+      "count": 1,
+      "detailFailures": 0
     },
     {
       "id": "bdgovtjob_rss",
-      "checkedAt": "2026-12-20T03:13:18.224642+06:00",
+      "checkedAt": "2026-12-20T10:52:35.407244+06:00",
       "ok": true,
       "count": 10,
       "detailFailures": 0
     },
     {
       "id": "livemcq_cat",
-      "checkedAt": "2026-12-20T03:13:18.224642+06:00",
-      "ok": true,
-      "count": 20,
-      "detailFailures": 0
+      "checkedAt": "2026-12-20T10:52:35.407244+06:00",
+      "ok": false,
+      "preserved": 19
     },
     {
       "id": "biddabari_list",
-      "checkedAt": "2026-12-20T03:13:18.224642+06:00",
+      "checkedAt": "2026-12-20T10:52:35.407244+06:00",
       "ok": true,
       "count": 20,
       "detailFailures": 0
@@ -2733,7 +2732,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:3fba76efdf2d",
@@ -2752,7 +2751,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:47247d58bce8",
@@ -2771,7 +2770,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:5a64109b20b0",
@@ -2790,7 +2789,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:604deaa8a39b",
@@ -2809,7 +2808,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:62bfac63f2ab",
@@ -2828,7 +2827,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:8ac2ebae2d73",
@@ -2847,7 +2846,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:8afa41db0261",
@@ -2866,7 +2865,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:8bf26d8fd1ae",
@@ -2885,7 +2884,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:8fe1a4046e19",
@@ -2904,7 +2903,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:98e36eb9657f",
@@ -2923,7 +2922,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:a794afab0731",
@@ -2942,7 +2941,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:ba64f28308d8",
@@ -2961,7 +2960,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:c258365a5334",
@@ -2980,7 +2979,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:d62a2f019e50",
@@ -2999,7 +2998,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:d71b0affced5",
@@ -3018,7 +3017,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:e7590bf695b8",
@@ -3037,7 +3036,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:f8623af03c88",
@@ -3056,7 +3055,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:f8aead381822",
@@ -3075,7 +3074,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bbari:f920c3242393",
@@ -3094,12 +3093,12 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
-      "id": "bdgj:1a397c30fd68",
+      "id": "bdgj:1bcfe4504109",
       "org": "BD Govt Job",
-      "title": "১৬৮ পদে বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ – Bangladesh Bank Job Circular 2026",
+      "title": "বরিশাল বিশ্ববিদ্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬ – University of Barishal Job Circular 2026",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -3107,13 +3106,13 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://bdgovtjob.net/bangladesh-bank-job-circular/",
+      "sourceUrl": "https://bdgovtjob.net/barisal-university-job-circular/",
       "sourceName": "BD Govt Job",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bdgj:3235d2cd950f",
@@ -3132,26 +3131,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
-    },
-    {
-      "id": "bdgj:424507f43a6d",
-      "org": "BD Govt Job",
-      "title": "৪০০০ পদে পুলিশ সাব-ইন্সপেক্টর এসআই নিয়োগ বিজ্ঞপ্তি ২০২৬ Police SI job circular 2026",
-      "sector": "unknown",
-      "gradeGroup": "unknown",
-      "gradeLabel": null,
-      "deadlineAt": null,
-      "deadlineDate": null,
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://bdgovtjob.net/police-si-job-circular/",
-      "sourceName": "BD Govt Job",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bdgj:5756406b8995",
@@ -3170,7 +3150,26 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
+    },
+    {
+      "id": "bdgj:5ef21625db5c",
+      "org": "BD Govt Job",
+      "title": "সকল গার্মেন্টস ও টেক্সটাইল নিয়োগ বিজ্ঞপ্তি ২০২৬ – Garments and Textile Job Circular 2026",
+      "sector": "unknown",
+      "gradeGroup": "unknown",
+      "gradeLabel": null,
+      "deadlineAt": null,
+      "deadlineDate": null,
+      "applyUrl": null,
+      "noticeUrl": null,
+      "sourceUrl": "https://bdgovtjob.net/garments-and-textile-job-circular/",
+      "sourceName": "BD Govt Job",
+      "verificationStatus": "unverified",
+      "districtStatus": "verify",
+      "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
+      "diplomaOnly": null,
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bdgj:6e6ee603243e",
@@ -3189,12 +3188,12 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
-      "id": "bdgj:92b36f801817",
+      "id": "bdgj:ab8419bc45f2",
       "org": "BD Govt Job",
-      "title": "৬৫৯ পদে ডাক অধিদপ্তর নিয়োগ বিজ্ঞপ্তি ২০২৬ Post Office Job Circular 2026",
+      "title": "বাংলাদেশ আর্মি ইউনিভার্সিটি অফ ইঞ্জিনিয়ারিং অ্যান্ড টেকনোলজি নিয়োগ বিজ্ঞপ্তি ২০২৬ – BAUET Job Circular 2026",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -3202,13 +3201,13 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://bdgovtjob.net/bangladesh-post-office-job-circular/",
+      "sourceUrl": "https://bdgovtjob.net/bauet-job-circular/",
       "sourceName": "BD Govt Job",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bdgj:b585d5f46481",
@@ -3227,7 +3226,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bdgj:c60d2a5d704e",
@@ -3246,7 +3245,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bdgj:d838ae8e8fac",
@@ -3265,7 +3264,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "bdgj:fbc4e1c50994",
@@ -3284,7 +3283,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     },
     {
       "id": "lmcq:01701ec682bf",
@@ -3648,9 +3647,9 @@
       "lastCheckedAt": "2026-12-20T03:13:18.224642+06:00"
     },
     {
-      "id": "palo:db4637e8b1f6",
+      "id": "palo:970a3bbb813b",
       "org": "Prothom Alo Chakri",
-      "title": "মহাসচিব নির্বাচনে ঐকমত্য হয়নি, জাতিসংঘে অন্তর্বর্তী প্রধান নিয়োগ হচ্ছে",
+      "title": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তরে ১০৮ জনের চাকরির সুযোগ, আবেদন ২১ ডিসেম্বর থেকে",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -3658,32 +3657,13 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/world/usa/mr7ujwv901",
+      "sourceUrl": "https://www.prothomalo.com/chakri/employment/bxcrl9s69y",
       "sourceName": "Prothom Alo Chakri",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-19T17:56:52.082275+06:00"
-    },
-    {
-      "id": "palo:e48df9c6ad5f",
-      "org": "Prothom Alo Chakri",
-      "title": "স্বাস্থ্য অধিদপ্তরের নবম গ্রেডের চাকরির পরীক্ষা ১২ জানুয়ারি",
-      "sector": "unknown",
-      "gradeGroup": "unknown",
-      "gradeLabel": null,
-      "deadlineAt": null,
-      "deadlineDate": null,
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/chakri/chakri-news/zxkku25iwh",
-      "sourceName": "Prothom Alo Chakri",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-19T17:56:52.082275+06:00"
+      "lastCheckedAt": "2026-12-20T10:52:35.407244+06:00"
     }
   ]
 }
