@@ -1,38 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:56:17.676652+06:00",
+  "generatedAt": "2026-12-30T05:30:28.634691+06:00",
   "sources": [
     {
       "id": "alljobs",
-      "checkedAt": "2026-12-29T20:56:17.676652+06:00",
+      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
       "ok": true,
       "count": 75,
       "detailFailures": 0
     },
     {
       "id": "prothomalo_chakri",
-      "checkedAt": "2026-12-29T20:56:17.676652+06:00",
-      "ok": true,
-      "count": 4,
-      "detailFailures": 0
+      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
+      "ok": false,
+      "preserved": 4
     },
     {
       "id": "bdgovtjob_rss",
-      "checkedAt": "2026-12-29T20:56:17.676652+06:00",
+      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
       "ok": true,
       "count": 10,
       "detailFailures": 0
     },
     {
       "id": "livemcq_cat",
-      "checkedAt": "2026-12-29T20:56:17.676652+06:00",
+      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
       "ok": true,
       "count": 20,
       "detailFailures": 0
     },
     {
       "id": "biddabari_list",
-      "checkedAt": "2026-12-29T20:56:17.676652+06:00",
+      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
       "ok": true,
       "count": 20,
       "detailFailures": 0
@@ -2006,7 +2005,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:358fc845d6bc",
@@ -2025,7 +2024,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:4199e6adbb3f",
@@ -2044,7 +2043,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:467e99f0ed80",
@@ -2063,7 +2062,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:48e4662b61d5",
@@ -2082,7 +2081,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:48ec1ea7ec55",
@@ -2101,7 +2100,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:604deaa8a39b",
@@ -2120,7 +2119,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:62bfac63f2ab",
@@ -2139,7 +2138,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:6abe2f8cc837",
@@ -2158,7 +2157,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:7c788f17652c",
@@ -2177,7 +2176,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:7fe62f87bd35",
@@ -2196,7 +2195,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:8ac2ebae2d73",
@@ -2215,7 +2214,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:8afa41db0261",
@@ -2234,7 +2233,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:8fe1a4046e19",
@@ -2253,7 +2252,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:98f3d69a8e81",
@@ -2272,7 +2271,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:a794afab0731",
@@ -2291,7 +2290,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:b7c417b0eb72",
@@ -2310,7 +2309,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:d18e0d043925",
@@ -2329,7 +2328,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:f8623af03c88",
@@ -2348,7 +2347,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bbari:f920c3242393",
@@ -2367,7 +2366,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:2a087e9ef4fd",
@@ -2386,7 +2385,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:32b3ddd5dccf",
@@ -2405,7 +2404,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:49fb01bdcbc3",
@@ -2424,7 +2423,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:522693ed9175",
@@ -2443,7 +2442,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:5a3b3e99a732",
@@ -2462,7 +2461,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:5ef21625db5c",
@@ -2481,7 +2480,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:8ece21be2f9b",
@@ -2500,7 +2499,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:a4c10c6f4a6a",
@@ -2519,7 +2518,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:b9e50a4890bf",
@@ -2538,7 +2537,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "bdgj:d1fe0a615fa8",
@@ -2557,7 +2556,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:00969a40736a",
@@ -2576,7 +2575,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:142813e33f91",
@@ -2595,7 +2594,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:1d6971438b5b",
@@ -2614,7 +2613,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:1d73d5bc0fff",
@@ -2633,7 +2632,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:2251c13cb57e",
@@ -2652,7 +2651,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:3d7c145a0d48",
@@ -2671,7 +2670,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:5d0c00da6927",
@@ -2690,7 +2689,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:63fb19bca62a",
@@ -2709,7 +2708,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:74b271e34b3a",
@@ -2728,7 +2727,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:85abcec2bc67",
@@ -2747,7 +2746,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:898d0d816581",
@@ -2766,7 +2765,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:903ff9688b5d",
@@ -2785,7 +2784,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:932aabe02521",
@@ -2804,7 +2803,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:9602e8d9c5d6",
@@ -2823,7 +2822,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:96ecd0c5e1dd",
@@ -2842,7 +2841,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:cc17bd6a1457",
@@ -2861,7 +2860,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:d2c1d33b4904",
@@ -2880,7 +2879,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:dc328272fa90",
@@ -2899,7 +2898,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:f326150b18be",
@@ -2918,7 +2917,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "lmcq:f68a70ae405f",
@@ -2937,7 +2936,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
     },
     {
       "id": "palo:07e6ccbf3652",
