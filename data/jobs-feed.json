@@ -1,37 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T05:30:28.634691+06:00",
+  "generatedAt": "2026-12-30T12:11:15.030845+06:00",
   "sources": [
     {
       "id": "alljobs",
-      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
+      "checkedAt": "2026-12-30T12:11:15.030845+06:00",
       "ok": true,
       "count": 75,
       "detailFailures": 0
     },
     {
       "id": "prothomalo_chakri",
-      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
-      "ok": false,
-      "preserved": 4
+      "checkedAt": "2026-12-30T12:11:15.030845+06:00",
+      "ok": true,
+      "count": 2,
+      "detailFailures": 0
     },
     {
       "id": "bdgovtjob_rss",
-      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
+      "checkedAt": "2026-12-30T12:11:15.030845+06:00",
       "ok": true,
       "count": 10,
       "detailFailures": 0
     },
     {
       "id": "livemcq_cat",
-      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
+      "checkedAt": "2026-12-30T12:11:15.030845+06:00",
       "ok": true,
       "count": 20,
       "detailFailures": 0
     },
     {
       "id": "biddabari_list",
-      "checkedAt": "2026-12-30T05:30:28.634691+06:00",
+      "checkedAt": "2026-12-30T12:11:15.030845+06:00",
       "ok": true,
       "count": 20,
       "detailFailures": 0
@@ -62,7 +63,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15432",
@@ -88,7 +89,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15433",
@@ -114,7 +115,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15448",
@@ -140,7 +141,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15449",
@@ -166,7 +167,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15450",
@@ -192,7 +193,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15451",
@@ -218,7 +219,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15452",
@@ -244,7 +245,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15453",
@@ -270,7 +271,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15668",
@@ -296,7 +297,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15669",
@@ -322,7 +323,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15645",
@@ -348,7 +349,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15650",
@@ -374,7 +375,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15651",
@@ -400,7 +401,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15652",
@@ -426,7 +427,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15674",
@@ -452,7 +453,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15677",
@@ -478,7 +479,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15678",
@@ -504,7 +505,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15680",
@@ -530,7 +531,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15784",
@@ -556,7 +557,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15787",
@@ -582,7 +583,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15792",
@@ -608,7 +609,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15793",
@@ -634,7 +635,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15819",
@@ -660,7 +661,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15820",
@@ -686,7 +687,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15822",
@@ -712,7 +713,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15824",
@@ -738,7 +739,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15696",
@@ -764,7 +765,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15697",
@@ -790,7 +791,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15776",
@@ -816,7 +817,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15798",
@@ -842,7 +843,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15800",
@@ -868,7 +869,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15802",
@@ -894,7 +895,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15655",
@@ -920,7 +921,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15657",
@@ -946,7 +947,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15661",
@@ -972,7 +973,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15703",
@@ -998,7 +999,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15828",
@@ -1024,7 +1025,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15763",
@@ -1050,7 +1051,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15767",
@@ -1076,7 +1077,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15691",
@@ -1102,7 +1103,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15695",
@@ -1128,7 +1129,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15866",
@@ -1154,7 +1155,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15687",
@@ -1180,7 +1181,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15688",
@@ -1206,7 +1207,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15711",
@@ -1232,7 +1233,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15717",
@@ -1258,7 +1259,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15720",
@@ -1284,7 +1285,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15722",
@@ -1310,7 +1311,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15723",
@@ -1336,7 +1337,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15724",
@@ -1362,7 +1363,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15725",
@@ -1388,7 +1389,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15726",
@@ -1414,7 +1415,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15727",
@@ -1440,7 +1441,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15728",
@@ -1466,7 +1467,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15729",
@@ -1492,7 +1493,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15747",
@@ -1518,7 +1519,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15869",
@@ -1544,7 +1545,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15870",
@@ -1570,7 +1571,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15872",
@@ -1596,7 +1597,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15702",
@@ -1622,7 +1623,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15779",
@@ -1648,7 +1649,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15638",
@@ -1674,7 +1675,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15686",
@@ -1700,7 +1701,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15737",
@@ -1726,7 +1727,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15833",
@@ -1752,7 +1753,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15834",
@@ -1778,7 +1779,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15837",
@@ -1804,7 +1805,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15838",
@@ -1830,7 +1831,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15843",
@@ -1856,7 +1857,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15845",
@@ -1882,7 +1883,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15892",
@@ -1908,7 +1909,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15880",
@@ -1934,7 +1935,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15883",
@@ -1960,7 +1961,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "alljobs:15875",
@@ -1986,7 +1987,7 @@
       "districtStatus": "verify",
       "districtNote": "",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:1e2a44bdeff0",
@@ -2005,7 +2006,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:358fc845d6bc",
@@ -2024,7 +2025,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:4199e6adbb3f",
@@ -2043,7 +2044,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:467e99f0ed80",
@@ -2062,26 +2063,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
-    },
-    {
-      "id": "bbari:48e4662b61d5",
-      "org": "Biddabari Circulars",
-      "title": "Customs Intelligence Investigation Directorate Ciid Job Circular 2026",
-      "sector": "unknown",
-      "gradeGroup": "unknown",
-      "gradeLabel": null,
-      "deadlineAt": null,
-      "deadlineDate": null,
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://biddabari.com/job-circular-details/customs-intelligence-investigation-directorate-ciid-job-circular-2026",
-      "sourceName": "Biddabari Circulars",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:48ec1ea7ec55",
@@ -2100,7 +2082,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:604deaa8a39b",
@@ -2119,7 +2101,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:62bfac63f2ab",
@@ -2138,7 +2120,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:6abe2f8cc837",
@@ -2157,7 +2139,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:7c788f17652c",
@@ -2176,7 +2158,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:7fe62f87bd35",
@@ -2195,7 +2177,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:8ac2ebae2d73",
@@ -2214,7 +2196,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:8afa41db0261",
@@ -2233,7 +2215,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:8fe1a4046e19",
@@ -2252,7 +2234,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:98f3d69a8e81",
@@ -2271,12 +2253,12 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
-      "id": "bbari:a794afab0731",
+      "id": "bbari:9955821606fe",
       "org": "Biddabari Circulars",
-      "title": "Civil Surgeon Office Jashore Csjashore Job Circular 2026",
+      "title": "Customs House Icd Chattogram Job Circular 2026",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -2284,13 +2266,13 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://biddabari.com/job-circular-details/civil-surgeon-office-jashore-csjashore-job-circular-2026",
+      "sourceUrl": "https://biddabari.com/job-circular-details/customs-house-icd-chattogram-job-circular-2026",
       "sourceName": "Biddabari Circulars",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:b7c417b0eb72",
@@ -2309,7 +2291,26 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
+    },
+    {
+      "id": "bbari:bbdcdeb18a5c",
+      "org": "Biddabari Circulars",
+      "title": "Dhaka South City Corporation Dscc Job Circular 2026",
+      "sector": "unknown",
+      "gradeGroup": "unknown",
+      "gradeLabel": null,
+      "deadlineAt": null,
+      "deadlineDate": null,
+      "applyUrl": null,
+      "noticeUrl": null,
+      "sourceUrl": "https://biddabari.com/job-circular-details/dhaka-south-city-corporation-dscc-job-circular-2026",
+      "sourceName": "Biddabari Circulars",
+      "verificationStatus": "unverified",
+      "districtStatus": "verify",
+      "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
+      "diplomaOnly": null,
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:d18e0d043925",
@@ -2328,7 +2329,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:f8623af03c88",
@@ -2347,7 +2348,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bbari:f920c3242393",
@@ -2366,7 +2367,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Biddabari Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:2a087e9ef4fd",
@@ -2385,7 +2386,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:32b3ddd5dccf",
@@ -2404,7 +2405,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:49fb01bdcbc3",
@@ -2423,7 +2424,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:522693ed9175",
@@ -2442,7 +2443,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:5a3b3e99a732",
@@ -2461,7 +2462,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:5ef21625db5c",
@@ -2480,12 +2481,12 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
-      "id": "bdgj:8ece21be2f9b",
+      "id": "bdgj:a3b91d9a83db",
       "org": "BD Govt Job",
-      "title": "৬০ পদে সিলেট এমএজি ওসমানী মেডিকেল কলেজ নিয়োগ বিজ্ঞপ্তি ২০২৬ – SOMC Job Circular 2026",
+      "title": "১৩৯ পদে মুন্সীগঞ্জ সিভিল সার্জনের কার্যালয় নিয়োগ বিজ্ঞপ্তি ২০২৬ – CS Munshiganj Job Circular 2026",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -2493,13 +2494,13 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://bdgovtjob.net/somc-job-circular/",
+      "sourceUrl": "https://bdgovtjob.net/cs-munshiganj-job-circular/",
       "sourceName": "BD Govt Job",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:a4c10c6f4a6a",
@@ -2518,7 +2519,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:b9e50a4890bf",
@@ -2537,7 +2538,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "bdgj:d1fe0a615fa8",
@@ -2556,7 +2557,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from BD Govt Job — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:00969a40736a",
@@ -2575,7 +2576,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:142813e33f91",
@@ -2594,7 +2595,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:1d6971438b5b",
@@ -2613,7 +2614,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:1d73d5bc0fff",
@@ -2632,7 +2633,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:2251c13cb57e",
@@ -2651,7 +2652,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:3d7c145a0d48",
@@ -2670,7 +2671,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:5d0c00da6927",
@@ -2689,7 +2690,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:63fb19bca62a",
@@ -2708,7 +2709,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:74b271e34b3a",
@@ -2727,7 +2728,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:85abcec2bc67",
@@ -2746,7 +2747,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:898d0d816581",
@@ -2765,7 +2766,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:903ff9688b5d",
@@ -2784,7 +2785,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:932aabe02521",
@@ -2803,7 +2804,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:9602e8d9c5d6",
@@ -2822,7 +2823,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:96ecd0c5e1dd",
@@ -2841,7 +2842,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:cc17bd6a1457",
@@ -2860,7 +2861,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:d2c1d33b4904",
@@ -2879,7 +2880,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:dc328272fa90",
@@ -2898,7 +2899,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:f326150b18be",
@@ -2917,7 +2918,7 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
       "id": "lmcq:f68a70ae405f",
@@ -2936,12 +2937,12 @@
       "districtStatus": "verify",
       "districtNote": "Lead from Live MCQ Circulars — verify official portal & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-30T05:30:28.634691+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
-      "id": "palo:07e6ccbf3652",
+      "id": "palo:096c55bb89a2",
       "org": "Prothom Alo Chakri",
-      "title": "ডিসেম্বরের প্রতিশ্রুতি রাখল পিএসসি: ৫২তম বিসিএসে আবেদন ১০ জানুয়ারি, সাধারণ ও বিশেষ বিসিএসের পার্থক্য কি",
+      "title": "৫২তম বিশেষ বিসিএস: প্রশাসন ও পুলিশে নিয়োগে পরীক্ষা হবে কম নম্বরে",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -2949,18 +2950,18 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/chakri/employment/zdmzaw4jha",
+      "sourceUrl": "https://www.prothomalo.com/chakri/chakri-news/hpvtbk1jh6",
       "sourceName": "Prothom Alo Chakri",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     },
     {
-      "id": "palo:12a5b6577608",
+      "id": "palo:8bd28ff2c2ca",
       "org": "Prothom Alo Chakri",
-      "title": "মোংলা ইপিজেডে ২৫০ কোটি টাকা বিনিয়োগ করবে চীনা প্রতিষ্ঠান, কী বানাবে",
+      "title": "চট্টগ্রাম কাস্টম হাউসে ১৩ থেকে ২০ গ্রেডে চাকরি, পদ ১৩১",
       "sector": "unknown",
       "gradeGroup": "unknown",
       "gradeLabel": null,
@@ -2968,51 +2969,13 @@
       "deadlineDate": null,
       "applyUrl": null,
       "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/business/industry/l2mugyrxk9",
+      "sourceUrl": "https://www.prothomalo.com/chakri/employment/ht1r1ki9ja",
       "sourceName": "Prothom Alo Chakri",
       "verificationStatus": "unverified",
       "districtStatus": "verify",
       "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
       "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
-    },
-    {
-      "id": "palo:34dc8afb1107",
-      "org": "Prothom Alo Chakri",
-      "title": "৫২তম বিসিএস: চাকরি থেকে অপসারিত প্রার্থীদেরও আবেদনের সুযোগ",
-      "sector": "unknown",
-      "gradeGroup": "unknown",
-      "gradeLabel": null,
-      "deadlineAt": null,
-      "deadlineDate": null,
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/chakri/chakri-news/nndu2x1k21",
-      "sourceName": "Prothom Alo Chakri",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
-    },
-    {
-      "id": "palo:9d0959202387",
-      "org": "Prothom Alo Chakri",
-      "title": "বিটিএসের কনসার্টে যেতে চাকরি ছাড়লেন আজকিয়া",
-      "sector": "unknown",
-      "gradeGroup": "unknown",
-      "gradeLabel": null,
-      "deadlineAt": null,
-      "deadlineDate": null,
-      "applyUrl": null,
-      "noticeUrl": null,
-      "sourceUrl": "https://www.prothomalo.com/entertainment/song/ithrwk7deu",
-      "sourceName": "Prothom Alo Chakri",
-      "verificationStatus": "unverified",
-      "districtStatus": "verify",
-      "districtNote": "Lead from Prothom Alo Chakri — open official notice to verify deadline & Gaibandha quota",
-      "diplomaOnly": null,
-      "lastCheckedAt": "2026-12-29T20:56:17.676652+06:00"
+      "lastCheckedAt": "2026-12-30T12:11:15.030845+06:00"
     }
   ]
 }
